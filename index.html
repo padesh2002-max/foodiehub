@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodieHub - Order Food Online</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav-container">
+        <a href="#" class="logo">🍽️ FoodieHub</a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Discover Great Food</h1>
+        <p>
+          Order from your favorite restaurants and get it delivered fresh to
+          your door
+        </p>
+        <div class="search-container">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search for restaurants, cuisines, or dishes..."
+            id="searchInput"
+          />
+          <button class="search-btn" onclick="searchRestaurants()">
+            🔍 Search
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+      <div class="container">
+        <h2 class="section-title">Popular Cuisines</h2>
+        <div class="category-grid">
+          <div class="category-card" onclick="filterByCuisine('Italian')">
+            <div class="category-icon">🍕</div>
+            <h3>Italian</h3>
+            <p>Pizza, Pasta & More</p>
+          </div>
+          <div class="category-card" onclick="filterByCuisine('Chinese')">
+            <div class="category-icon">🥡</div>
+            <h3>Chinese</h3>
+            <p>Noodles, Rice & Dim Sum</p>
+          </div>
+          <div class="category-card" onclick="filterByCuisine('Indian')">
+            <div class="category-icon">🍛</div>
+            <h3>Indian</h3>
+            <p>Curry, Biryani & Tandoor</p>
+          </div>
+          <div class="category-card" onclick="filterByCuisine('Mexican')">
+            <div class="category-icon">🌮</div>
+            <h3>Mexican</h3>
+            <p>Tacos, Burritos & More</p>
+          </div>
+          <div class="category-card" onclick="filterByCuisine('American')">
+            <div class="category-icon">🍔</div>
+            <h3>American</h3>
+            <p>Burgers, Fries & Shakes</p>
+          </div>
+          <div class="category-card" onclick="filterByCuisine('Japanese')">
+            <div class="category-icon">🍣</div>
+            <h3>Japanese</h3>
+            <p>Sushi, Ramen & Tempura</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section class="restaurants" id="restaurants">
+      <div class="container">
+        <h2 class="section-title">Featured Restaurants</h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" onclick="filterRestaurants('all')">
+            All
+          </button>
+          <button class="filter-btn" onclick="filterRestaurants('rating')">
+            Top Rated
+          </button>
+          <button class="filter-btn" onclick="filterRestaurants('delivery')">
+            Fast Delivery
+          </button>
+          <button class="filter-btn" onclick="filterRestaurants('offers')">
+            Great Offers
+          </button>
+        </div>
+        <div class="restaurant-grid" id="restaurantGrid">
+          <!-- Restaurant cards will be populated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-links">
+          <a href="#about">About Us</a>
+          <a href="#careers">Careers</a>
+          <a href="#contact">Contact</a>
+          <a href="#privacy">Privacy Policy</a>
+          <a href="#terms">Terms of Service</a>
+        </div>
+        <p>
+          &copy; 2024 FoodieHub. All rights reserved. Made with ❤️ for food
+          lovers
+        </p>
+      </div>
+    </footer>
+
+    <!-- Restaurant Modal -->
+    <div class="modal" id="restaurantModal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div id="modalContent">
+          <!-- Modal content will be populated by JavaScript -->
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
